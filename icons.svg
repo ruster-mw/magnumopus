@@ -1,0 +1,939 @@
+<svg xmlns="http://www.w3.org/2000/svg"> 
+    <symbol viewBox="0 0 266.66666 266.66666" fill="currentColor" id="player1">           
+                        <rect   
+                            id="rect1"
+                            width="240.61874"
+                            height="36.092812"
+                            x="12.493666"
+                            y="217.01959" />
+                        <rect           
+                            id="rect2"
+                            width="213.31776"
+                            height="27.300972"
+                            x="27.300972"
+                            y="191.56953" />
+                        <rect          
+                             id="rect3"
+                            width="187.86771"
+                            height="15.270036"
+                            x="39.331909"
+                            y="179.07587" />
+                        <rect       
+                            id="rect4"
+                            width="162.41765"
+                            height="22.21096"
+                            x="51.825573"
+                            y="165.65675" />
+                        <rect         
+                           id="rect5"
+                           width="36.555538"
+                           height="21.285503"
+                           x="63.85651"
+                           y="153.16309" />
+                        <rect     
+                           id="rect6"
+                           width="37.943726"
+                           height="17.120949"
+                           x="164.73129"
+                           y="153.62581" />
+                        <rect           
+                           id="rect7"
+                           width="136.50487"
+                           height="48.586475"
+                           x="64.781967"
+                           y="51.825573" />
+                        <rect
+                           style="stroke-width:1.69161;"
+                           id="rect8"
+                           width="110.36318"
+                           height="38.640293"
+                           x="78.084175"
+                           y="75.770531" />
+                        <rect
+                           style="stroke-width:1.50806;"
+                           id="rect9"
+                           width="86.484863"
+                           height="25.404732"
+                           x="90.023331"
+                           y="101.59154" />
+                        <rect           
+                           id="rect10"
+                           width="63.85651"
+                           height="11.568209"
+                           x="101.80024"
+                           y="127.2503" />
+                        <rect          
+                           id="rect11"
+                           width="112.44299"
+                           height="15.270036"
+                           x="76.350174"
+                           y="38.869183" />
+                        <rect          
+                           id="rect12"
+                           width="87.455658"
+                           height="15.732764"
+                           x="90.232025"
+                           y="26.838243" />
+                        <rect          
+                           id="rect13"
+                           width="63.393784"
+                           height="23.136417"
+                           x="101.33751"
+                           y="12.956393" />
+                    </symbol>
+    <symbol id="player2" viewBox="0 0 48 48" fill="currentColor">
+                        <rect
+                         style="stroke-width:0.109552;"
+                         id="rect1"
+                         width="26.360147"
+                         height="3.9540219"
+                         x="2.9320724"
+                         y="37.245377" />
+                        <rect
+                         style="stroke-width:0.109552;"
+                         id="rect2"
+                         width="23.369284"
+                         height="2.9908626"
+                         x="4.554235"
+                         y="34.457283" />
+                        <rect
+                         style="stroke-width:0.109552;"
+                         id="rect3"
+                         width="20.58119"
+                         height="1.6728555"
+                         x="5.8722425"
+                         y="33.088581" />
+                        <rect
+                         style="stroke-width:0.109552;"
+                         id="rect4"
+                         width="17.793098"
+                         height="2.4332442"
+                         x="7.240942"
+                         y="31.618498" />
+                        <rect
+                         style="stroke-width:0.109552;"
+                         id="rect5"
+                         width="4.0047145"
+                         height="2.3318591"
+                         x="8.5589495"
+                         y="30.249798" />
+                        <rect
+                         style="stroke-width:0.109552;"
+                         id="rect6"
+                         width="4.1567926"
+                         height="1.8756258"
+                         x="19.609934"
+                         y="30.300489" />
+                        <rect
+                         style="stroke-width:0.109552;"
+                         id="rect7"
+                         width="14.954314"
+                         height="5.322722"
+                         x="8.6603346"
+                         y="19.148121" />
+                        <rect
+                         style="stroke-width:0.138559;"
+                         id="rect8"
+                         width="12.137214"
+                         height="2.3572798"
+                         x="10.094232"
+                         y="23.670528" />
+                        <rect
+                         style="stroke-width:0.117928;"
+                         id="rect9"
+                         width="9.5218296"
+                         height="1.4110163"
+                         x="11.401923"
+                         y="25.995808" />
+                        <rect
+                         style="stroke-width:0.109552;"
+                         id="rect10"
+                         width="6.9955773"
+                         height="1.2673147"
+                         x="12.715742"
+                         y="27.411013" />
+                        <rect
+                         style="stroke-width:0.109552;"
+                         id="rect11"
+                         width="12.318299"
+                         height="1.6728555"
+                         x="9.9276495"
+                         y="17.728729" />
+                        <rect
+                         style="stroke-width:0.109552;"
+                         id="rect12"
+                         width="9.5808992"
+                         height="1.7235481"
+                         x="11.448427"
+                         y="16.410721" />
+                        <rect
+                         style="stroke-width:0.109552;"
+                         id="rect13"
+                         width="6.9448848"
+                         height="2.5346293"
+                         x="12.66505"
+                         y="14.889943" />
+                        <rect
+                         style="stroke-width:0.109552;"
+                         id="rect1-5"
+                         width="26.360147"
+                         height="3.9540219"
+                         x="19.362751"
+                         y="31.871557" />
+                        <rect
+                         style="stroke-width:0.109552;"
+                         id="rect2-5"
+                         width="23.369284"
+                         height="2.9908626"
+                         x="20.984913"
+                         y="29.083464" />
+                        <rect
+                         style="stroke-width:0.109552;"
+                         id="rect3-1"
+                         width="20.58119"
+                         height="1.6728555"
+                         x="22.302921"
+                         y="27.714764" />
+                        <rect
+                         style="stroke-width:0.109552;"
+                         id="rect4-7"
+                         width="17.793098"
+                         height="2.4332442"
+                         x="23.671621"
+                         y="26.24468" />
+                        <rect
+                         style="stroke-width:0.109552;"
+                         id="rect5-1"
+                         width="4.0047145"
+                         height="2.3318591"
+                         x="24.989628"
+                         y="24.87598" />
+                        <rect
+                         style="stroke-width:0.109552;"
+                         id="rect6-1"
+                         width="4.1567926"
+                         height="1.8756258"
+                         x="36.040611"
+                         y="24.926672" />
+                        <rect
+                         style="stroke-width:0.109552;"
+                         id="rect7-5"
+                         width="14.954314"
+                         height="5.322722"
+                         x="25.091013"
+                         y="13.774302" />
+                        <rect
+                         style="stroke-width:0.128758;"
+                         id="rect8-2"
+                         width="12.147017"
+                         height="2.0339172"
+                         x="26.52001"
+                         y="18.624975" />
+                        <rect
+                         style="stroke-width:0.117928;"
+                         id="rect9-7"
+                         width="9.5218296"
+                         height="1.4110163"
+                         x="27.832602"
+                         y="20.62199" />
+                        <rect
+                         style="stroke-width:0.109552;"
+                         id="rect10-6"
+                         width="6.9955773"
+                         height="1.2673147"
+                         x="29.146421"
+                         y="22.037195" />
+                        <rect
+                         style="stroke-width:0.109552;"
+                         id="rect11-1"
+                         width="12.318299"
+                         height="1.6728555"
+                         x="26.358328"
+                         y="12.35491" />
+                        <rect
+                         style="stroke-width:0.109552;"
+                         id="rect12-4"
+                         width="9.5808992"
+                         height="1.7235481"
+                         x="27.879107"
+                         y="11.036902" />
+                        <rect
+                         style="stroke-width:0.109552;"
+                         id="rect13-2"
+                         width="6.9448848"
+                         height="2.5346293"
+                         x="29.095728"
+                         y="9.5161247" />
+                    </symbol>
+                    <svg viewBox="0 0 48 48" fill="currentColor" class="play-image">
+                            <rect
+                               style="stroke-width:0.102713;stroke-opacity:1"
+                               id="rect1"
+                               width="24.714741"
+                               height="3.707211"
+                               x="11.344608"
+                               y="38.66534" />
+                            <rect
+                               style="stroke-width:0.102713;stroke-opacity:1"
+                               id="rect2"
+                               width="21.910566"
+                               height="2.8041723"
+                               x="12.865516"
+                               y="36.051285" />
+                            <rect
+                               style="stroke-width:0.102713;stroke-opacity:1"
+                               id="rect3"
+                               width="19.296509"
+                               height="1.5684354"
+                               x="14.101253"
+                               y="34.768017" />
+                            <rect
+                               style="stroke-width:0.102713;stroke-opacity:1"
+                               id="rect4"
+                               width="16.682449"
+                               height="2.2813606"
+                               x="15.384518"
+                               y="33.389698" />
+                            <rect
+                               style="stroke-width:0.102713;stroke-opacity:1"
+                               id="rect5"
+                               width="3.7547393"
+                               height="2.1863039"
+                               x="16.620255"
+                               y="32.10643" />
+                            <rect
+                               style="stroke-width:0.102713;stroke-opacity:1"
+                               id="rect6"
+                               width="3.8973246"
+                               height="1.7585489"
+                               x="26.981434"
+                               y="32.153957" />
+                            <rect
+                               style="stroke-width:0.102713;stroke-opacity:1"
+                               id="rect7"
+                               width="14.020863"
+                               height="4.9904761"
+                               x="16.715311"
+                               y="21.697723" />
+                            <rect
+                               style="stroke-width:0.132254;stroke-opacity:1"
+                               id="rect8"
+                               width="11.377262"
+                               height="2.2911119"
+                               x="18.060877"
+                               y="25.855696" />
+                            <rect
+                               style="stroke-width:0.110567;stroke-opacity:1"
+                               id="rect9"
+                               width="8.927475"
+                               height="1.3229403"
+                               x="19.285769"
+                               y="28.117975" />
+                            <rect
+                               style="stroke-width:0.102713;stroke-opacity:1"
+                               id="rect10"
+                               width="6.5589118"
+                               height="1.1882087"
+                               x="20.51758"
+                               y="29.444843" />
+                            <rect
+                               style="stroke-width:0.102713;stroke-opacity:1"
+                               id="rect11"
+                               width="11.549389"
+                               height="1.5684354"
+                               x="17.903521"
+                               y="20.36693" />
+                            <rect
+                               style="stroke-width:0.102713;stroke-opacity:1"
+                               id="rect12"
+                               width="8.9828577"
+                               height="1.6159638"
+                               x="19.32937"
+                               y="19.131191" />
+                            <rect
+                               style="stroke-width:0.102713;stroke-opacity:1"
+                               id="rect13"
+                               width="6.5113835"
+                               height="2.3764174"
+                               x="20.470051"
+                               y="17.705341" />
+    
+                        <g
+                           id="g2-4"
+                           transform="matrix(0.77692327,0,0,0.77692327,-6.5531309,-6.8409454)">
+                          <g
+                             id="g2"
+                             transform="translate(-1.9709647,2.8806407)">
+                            <rect
+                               style="stroke-width:0.102713;stroke-opacity:1"
+                               id="rect1-6"
+                               width="24.714741"
+                               height="3.707211"
+                               x="11.344608"
+                               y="38.66534" />
+                            <rect
+                               style="stroke-width:0.102713;stroke-opacity:1"
+                               id="rect2-0"
+                               width="21.910566"
+                               height="2.8041723"
+                               x="12.865516"
+                               y="36.051285" />
+                            <rect
+                               style="stroke-width:0.102713;stroke-opacity:1"
+                               id="rect3-6"
+                               width="19.296509"
+                               height="1.5684354"
+                               x="14.101253"
+                               y="34.768017" />
+                            <rect
+                               style="stroke-width:0.102713;stroke-opacity:1"
+                               id="rect4-6"
+                               width="16.682449"
+                               height="2.2813606"
+                               x="15.384518"
+                               y="33.389698" />
+                            <rect
+                               style="stroke-width:0.102713;stroke-opacity:1"
+                               id="rect5-1"
+                               width="3.7547393"
+                               height="2.1863039"
+                               x="16.620255"
+                               y="32.10643" />
+                            <rect
+                               style="stroke-width:0.102713;stroke-opacity:1"
+                               id="rect6-8"
+                               width="3.8973246"
+                               height="1.7585489"
+                               x="26.981434"
+                               y="32.153957" />
+                            <rect
+                               style="stroke-width:0.102713;stroke-opacity:1"
+                               id="rect7-4"
+                               width="14.020863"
+                               height="4.9904761"
+                               x="16.715311"
+                               y="21.697723" />
+                            <rect
+                               style="stroke-width:0.132254;stroke-opacity:1"
+                               id="rect8-96"
+                               width="11.377262"
+                               height="2.2911119"
+                               x="18.060877"
+                               y="25.855696" />
+                            <rect
+                               style="stroke-width:0.110567;stroke-opacity:1"
+                               id="rect9-3"
+                               width="8.927475"
+                               height="1.3229403"
+                               x="19.285769"
+                               y="28.117975" />
+                            <rect
+                               style="stroke-width:0.102713;stroke-opacity:1"
+                               id="rect10-7"
+                               width="6.5589118"
+                               height="1.1882087"
+                               x="20.51758"
+                               y="29.444843" />
+                            <rect
+                               style="stroke-width:0.102713;stroke-opacity:1"
+                               id="rect11-8"
+                               width="11.549389"
+                               height="1.5684354"
+                               x="17.903521"
+                               y="20.36693" />
+                            <rect
+                               style="stroke-width:0.102713;stroke-opacity:1"
+                               id="rect12-8"
+                               width="8.9828577"
+                               height="1.6159638"
+                               x="19.32937"
+                               y="19.131191" />
+                            <rect
+                               style="stroke-width:0.102713;stroke-opacity:1"
+                               id="rect13-2"
+                               width="6.5113835"
+                               height="2.3764174"
+                               x="20.470051"
+                               y="17.705341" />
+                          </g>
+                        </g>
+                        <g
+                           id="g2-4-9"
+                           transform="matrix(0.77692327,0,0,0.77692327,18.664047,-9.7256075)">
+                          <rect
+                             style="stroke-width:0.102713;stroke-opacity:1"
+                             id="rect1-6-8"
+                             width="24.714741"
+                             height="3.707211"
+                             x="11.344608"
+                             y="38.66534" />
+                          <rect
+                             style="stroke-width:0.102713;stroke-opacity:1"
+                             id="rect2-0-4"
+                             width="21.910566"
+                             height="2.8041723"
+                             x="12.865516"
+                             y="36.051285" />
+                          <rect
+                             style="stroke-width:0.102713;stroke-opacity:1"
+                             id="rect3-6-0"
+                             width="19.296509"
+                             height="1.5684354"
+                             x="14.101253"
+                             y="34.768017" />
+                          <rect
+                             style="stroke-width:0.102713;stroke-opacity:1"
+                             id="rect4-6-7"
+                             width="16.682449"
+                             height="2.2813606"
+                             x="15.384518"
+                             y="33.389698" />
+                          <rect
+                             style="stroke-width:0.102713;stroke-opacity:1"
+                             id="rect5-1-6"
+                             width="3.7547393"
+                             height="2.1863039"
+                             x="16.620255"
+                             y="32.10643" />
+                          <rect
+                             style="stroke-width:0.102713;stroke-opacity:1"
+                             id="rect6-8-3"
+                             width="3.8973246"
+                             height="1.7585489"
+                             x="26.981434"
+                             y="32.153957" />
+                          <rect
+                             style="stroke-width:0.102713;stroke-opacity:1"
+                             id="rect7-4-6"
+                             width="14.020863"
+                             height="4.9904761"
+                             x="16.715311"
+                             y="21.697723" />
+                          <rect
+                             style="stroke-width:0.132254;stroke-opacity:1"
+                             id="rect8-96-1"
+                             width="11.377262"
+                             height="2.2911119"
+                             x="18.060877"
+                             y="25.855696" />
+                          <rect
+                             style="stroke-width:0.110567;stroke-opacity:1"
+                             id="rect9-3-5"
+                             width="8.927475"
+                             height="1.3229403"
+                             x="19.285769"
+                             y="28.117975" />
+                          <rect
+                             style="stroke-width:0.102713;stroke-opacity:1"
+                             id="rect10-7-4"
+                             width="6.5589118"
+                             height="1.1882087"
+                             x="20.51758"
+                             y="29.444843" />
+                          <rect
+                             style="stroke-width:0.102713;stroke-opacity:1"
+                             id="rect11-8-2"
+                             width="11.549389"
+                             height="1.5684354"
+                             x="17.903521"
+                             y="20.36693" />
+                          <rect
+                             style="stroke-width:0.102713;stroke-opacity:1"
+                             id="rect12-8-0"
+                             width="8.9828577"
+                             height="1.6159638"
+                             x="19.32937"
+                             y="19.131191" />
+                          <rect
+                             style="stroke-width:0.102713;stroke-opacity:1"
+                             id="rect13-2-9"
+                             width="6.5113835"
+                             height="2.3764174"
+                             x="20.470051"
+                             y="17.705341" />
+                        </g>
+    
+
+                    </svg>
+                    <svg
+                               class="play-image"
+                               viewBox="0 0 48 48"
+                               fill="currentColor"
+                               version="1.1"
+                               id="svg1"
+                               inkscape:version="1.4 (86a8ad7, 2024-10-11)"
+                               sodipodi:docname="player4.svg"
+                               xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+                               xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+                               xmlns="http://www.w3.org/2000/svg"
+                               xmlns:svg="http://www.w3.org/2000/svg">
+                              <sodipodi:namedview
+                                 id="namedview1"
+                                 pagecolor="#505050"
+                                 bordercolor="#eeeeee"
+                                 borderopacity="1"
+                                 inkscape:showpageshadow="0"
+                                 inkscape:pageopacity="0"
+                                 inkscape:pagecheckerboard="0"
+                                 inkscape:deskcolor="#505050"
+                                 inkscape:document-units="px"
+                                 inkscape:zoom="12.006084"
+                                 inkscape:cx="29.193532"
+                                 inkscape:cy="30.026444"
+                                 inkscape:window-width="1920"
+                                 inkscape:window-height="1017"
+                                 inkscape:window-x="-8"
+                                 inkscape:window-y="-8"
+                                 inkscape:window-maximized="1"
+                                 inkscape:current-layer="layer1" />
+                              <defs
+                                 id="defs1" />
+                              <g
+                                 inkscape:label="Warstwa 1"
+                                 inkscape:groupmode="layer"
+                                 id="layer1">
+                                <g
+                                   id="g14"
+                                   transform="matrix(0.09789806,0,0,0.09789806,22.074522,18.865648)">
+                                  <rect
+                                     id="rect1"
+                                     width="240.61874"
+                                     height="36.092812"
+                                     x="12.493666"
+                                     y="217.01959" />
+                                  <rect
+                                     id="rect2"
+                                     width="213.31776"
+                                     height="27.300972"
+                                     x="27.300972"
+                                     y="191.56953" />
+                                  <rect
+                                     id="rect3"
+                                     width="187.86771"
+                                     height="15.270036"
+                                     x="39.331909"
+                                     y="179.07587" />
+                                  <rect
+                                     id="rect4"
+                                     width="162.41765"
+                                     height="22.21096"
+                                     x="51.825573"
+                                     y="165.65675" />
+                                  <rect
+                                     id="rect5"
+                                     width="36.555538"
+                                     height="21.285503"
+                                     x="63.85651"
+                                     y="153.16309" />
+                                  <rect
+                                     id="rect6"
+                                     width="37.943726"
+                                     height="17.120949"
+                                     x="164.73129"
+                                     y="153.62581" />
+                                  <rect
+                                     id="rect7"
+                                     width="136.50487"
+                                     height="48.586475"
+                                     x="64.781967"
+                                     y="51.825573" />
+                                  <rect
+                                     style="stroke-width:1.23724;stroke-opacity:1"
+                                     id="rect8"
+                                     width="110.81756"
+                                     height="20.585533"
+                                     x="77.856987"
+                                     y="94.052475" />
+                                  <rect
+                                     style="stroke-width:1.30995;"
+                                     id="rect9"
+                                     width="86.682976"
+                                     height="19.124645"
+                                     x="89.924278"
+                                     y="107.97068" />
+                                  <rect
+                                     id="rect10"
+                                     width="63.85651"
+                                     height="11.568209"
+                                     x="101.80024"
+                                     y="127.2503" />
+                                  <rect
+                                     id="rect11"
+                                     width="112.44299"
+                                     height="15.270036"
+                                     x="76.350174"
+                                     y="38.869183" />
+                                  <rect
+                                     id="rect12"
+                                     width="87.455658"
+                                     height="15.732764"
+                                     x="90.232025"
+                                     y="26.838243" />
+                                  <rect
+                                     id="rect13"
+                                     width="63.393784"
+                                     height="23.136417"
+                                     x="101.33751"
+                                     y="12.956393" />
+                                </g>
+                                <g
+                                   id="g14-7"
+                                   transform="matrix(0.09789806,0,0,0.09789806,-0.58047784,18.867381)"
+                                   inkscape:transform-center-x="-24.154421"
+                                   inkscape:transform-center-y="1.8324043">
+                                  <rect
+                                     id="rect1-5"
+                                     width="240.61874"
+                                     height="36.092812"
+                                     x="12.493666"
+                                     y="217.01959" />
+                                  <rect
+                                     id="rect2-4"
+                                     width="213.31776"
+                                     height="27.300972"
+                                     x="27.300972"
+                                     y="191.56953" />
+                                  <rect
+                                     id="rect3-1"
+                                     width="187.86771"
+                                     height="15.270036"
+                                     x="39.331909"
+                                     y="179.07587" />
+                                  <rect
+                                     id="rect4-2"
+                                     width="162.41765"
+                                     height="22.21096"
+                                     x="51.825573"
+                                     y="165.65675" />
+                                  <rect
+                                     id="rect5-0"
+                                     width="36.555538"
+                                     height="21.285503"
+                                     x="63.85651"
+                                     y="153.16309" />
+                                  <rect
+                                     id="rect6-0"
+                                     width="37.943726"
+                                     height="17.120949"
+                                     x="164.73129"
+                                     y="153.62581" />
+                                  <rect
+                                     id="rect7-1"
+                                     width="136.50487"
+                                     height="48.586475"
+                                     x="64.781967"
+                                     y="51.825573" />
+                                  <rect
+                                     style="stroke-width:1.23724;stroke-opacity:1"
+                                     id="rect8-4"
+                                     width="110.81756"
+                                     height="20.585533"
+                                     x="77.856987"
+                                     y="94.052475" />
+                                  <rect
+                                     style="stroke-width:1.30995;"
+                                     id="rect9-6"
+                                     width="86.682976"
+                                     height="19.124645"
+                                     x="89.924278"
+                                     y="107.97068" />
+                                  <rect
+                                     id="rect10-0"
+                                     width="63.85651"
+                                     height="11.568209"
+                                     x="101.80024"
+                                     y="127.2503" />
+                                  <rect
+                                     id="rect11-7"
+                                     width="112.44299"
+                                     height="15.270036"
+                                     x="76.350174"
+                                     y="38.869183" />
+                                  <rect
+                                     id="rect12-1"
+                                     width="87.455658"
+                                     height="15.732764"
+                                     x="90.232025"
+                                     y="26.838243" />
+                                  <rect
+                                     id="rect13-7"
+                                     width="63.393784"
+                                     height="23.136417"
+                                     x="101.33751"
+                                     y="12.956393" />
+                                </g>
+                                <g
+                                   id="g14-7-3"
+                                   transform="matrix(0.06729506,0,0,0.06888942,3.3598858,2.1475438)"
+                                   inkscape:transform-center-x="-16.603733"
+                                   inkscape:transform-center-y="1.2894353">
+                                  <rect
+                                     id="rect1-5-3"
+                                     width="240.61874"
+                                     height="36.092812"
+                                     x="12.493666"
+                                     y="217.01959" />
+                                  <rect
+                                     id="rect2-4-5"
+                                     width="213.31776"
+                                     height="27.300972"
+                                     x="27.300972"
+                                     y="191.56953" />
+                                  <rect
+                                     id="rect3-1-9"
+                                     width="187.86771"
+                                     height="15.270036"
+                                     x="39.331909"
+                                     y="179.07587" />
+                                  <rect
+                                     id="rect4-2-9"
+                                     width="162.41765"
+                                     height="22.21096"
+                                     x="51.825573"
+                                     y="165.65675" />
+                                  <rect
+                                     id="rect5-0-8"
+                                     width="36.555538"
+                                     height="21.285503"
+                                     x="63.85651"
+                                     y="153.16309" />
+                                  <rect
+                                     id="rect6-0-1"
+                                     width="37.943726"
+                                     height="17.120949"
+                                     x="164.73129"
+                                     y="153.62581" />
+                                  <rect
+                                     id="rect7-1-8"
+                                     width="136.50487"
+                                     height="48.586475"
+                                     x="64.781967"
+                                     y="51.825573" />
+                                  <rect
+                                     style="stroke-width:1.23724;stroke-opacity:1"
+                                     id="rect8-4-2"
+                                     width="110.81756"
+                                     height="20.585533"
+                                     x="77.856987"
+                                     y="94.052475" />
+                                  <rect
+                                     style="stroke-width:1.30995;"
+                                     id="rect9-6-6"
+                                     width="86.682976"
+                                     height="19.124645"
+                                     x="89.924278"
+                                     y="107.97068" />
+                                  <rect
+                                     id="rect10-0-6"
+                                     width="63.85651"
+                                     height="11.568209"
+                                     x="101.80024"
+                                     y="127.2503" />
+                                  <rect
+                                     id="rect11-7-0"
+                                     width="112.44299"
+                                     height="15.270036"
+                                     x="76.350174"
+                                     y="38.869183" />
+                                  <rect
+                                     id="rect12-1-3"
+                                     width="87.455658"
+                                     height="15.732764"
+                                     x="90.232025"
+                                     y="26.838243" />
+                                  <rect
+                                     id="rect13-7-8"
+                                     width="63.393784"
+                                     height="23.136417"
+                                     x="101.33751"
+                                     y="12.956393" />
+                                </g>
+                                <g
+                                   id="g14-7-3-5"
+                                   transform="matrix(0.06824857,0,0,0.06986552,26.087517,1.8803609)"
+                                   inkscape:transform-center-x="-16.838993"
+                                   inkscape:transform-center-y="1.3077052">
+                                  <rect
+                                     id="rect1-5-3-0"
+                                     width="240.61874"
+                                     height="36.092812"
+                                     x="12.493666"
+                                     y="217.01959" />
+                                  <rect
+                                     id="rect2-4-5-9"
+                                     width="213.31776"
+                                     height="27.300972"
+                                     x="27.300972"
+                                     y="191.56953" />
+                                  <rect
+                                     id="rect3-1-9-4"
+                                     width="187.86771"
+                                     height="15.270036"
+                                     x="39.331909"
+                                     y="179.07587" />
+                                  <rect
+                                     id="rect4-2-9-7"
+                                     width="162.41765"
+                                     height="22.21096"
+                                     x="51.825573"
+                                     y="165.65675" />
+                                  <rect
+                                     id="rect5-0-8-8"
+                                     width="36.555538"
+                                     height="21.285503"
+                                     x="63.85651"
+                                     y="153.16309" />
+                                  <rect
+                                     id="rect6-0-1-3"
+                                     width="37.943726"
+                                     height="17.120949"
+                                     x="164.73129"
+                                     y="153.62581" />
+                                  <rect
+                                     id="rect7-1-8-5"
+                                     width="136.50487"
+                                     height="48.586475"
+                                     x="64.781967"
+                                     y="51.825573" />
+                                  <rect
+                                     style="stroke-width:1.23724;stroke-opacity:1"
+                                     id="rect8-4-2-1"
+                                     width="110.81756"
+                                     height="20.585533"
+                                     x="77.856987"
+                                     y="94.052475" />
+                                  <rect
+                                     style="stroke-width:1.30995;"
+                                     id="rect9-6-6-2"
+                                     width="86.682976"
+                                     height="19.124645"
+                                     x="89.924278"
+                                     y="107.97068" />
+                                  <rect
+                                     id="rect10-0-6-0"
+                                     width="63.85651"
+                                     height="11.568209"
+                                     x="101.80024"
+                                     y="127.2503" />
+                                  <rect
+                                     id="rect11-7-0-1"
+                                     width="112.44299"
+                                     height="15.270036"
+                                     x="76.350174"
+                                     y="38.869183" />
+                                  <rect
+                                     id="rect12-1-3-6"
+                                     width="87.455658"
+                                     height="15.732764"
+                                     x="90.232025"
+                                     y="26.838243" />
+                                  <rect
+                                     id="rect13-7-8-4"
+                                     width="63.393784"
+                                     height="23.136417"
+                                     x="101.33751"
+                                     y="12.956393" />
+                                </g>
+                              </g>
+                    </svg>
+</svg>

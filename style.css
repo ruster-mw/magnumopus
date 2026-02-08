@@ -1,0 +1,550 @@
+:root{
+    --color1: #020206;
+    --color2: #ffffff;
+    --color3:/* #c900ae */ #00ffff;
+    --color4: #090913;
+    --color5: #00ffff80;
+    --font1: 'Press Start 2P', sans-serif;  
+}
+html{
+    height: 100%;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+}
+body{
+    padding: 0;
+    margin: 0;
+    /* background-image: url(./assets/starrynight.gif); */
+    scroll-behavior: smooth;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    background-color: var(--color1);
+    color: var(--color3);
+}
+.overlay{
+    width: 100%;
+    height: 100%;
+    background-color: var(--color4);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    z-index: 1000;
+}
+.overlay>img{
+    width: 50%;
+    height: 50%;
+    min-width:300px;
+    min-height: 300px;
+}
+.overlay>p{
+    font-family: sans-serif;
+}
+.overlay-hidden{
+    display: none;
+}
+.hidden{
+    display: none;
+}
+/* 
+
+this is the side bar code 
+
+*/
+header{
+    width: 100%;
+    min-height: clamp(80px, 18vh, 180px);
+    text-transform: uppercase;
+    text-shadow: 0 0 12px var(--color5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: clamp(1rem, 2.6vw, 4.6rem);
+    margin: 0 auto;
+    font-family: var(--font1);
+    font-style: normal;
+    padding: 10px;
+    box-sizing: border-box;
+
+}
+.logo{
+    width: 80px;
+    height: 80px;
+}
+aside{
+    width: clamp(320px,25vw,600px);
+    /* min-width: 280px; */
+    height: 100%;
+    box-sizing: border-box;
+    position: relative;
+    transition: all 0.3s;
+}
+.bar{
+    position: absolute;
+    inset: 2px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 3px;
+    gap: 14px;
+    background-color: var(--color1);
+}
+aside::after{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: linear-gradient(-80deg, var(--color3),var(--color3),rgb(163, 163, 163),var(--color3),var(--color3));
+    z-index: -1;
+    animation: slide 2s infinite linear;
+    background-size: 200% 100%;
+    background-position-x: 150%;
+    transition: all 0.3s;
+}
+@keyframes slide {
+    0%{
+        background-position-x: 150%;
+    }
+    100%{
+        background-position-x: -50%;
+    }
+}
+.bar-button{
+    width: 90%;
+    min-height: 9%;
+    background-color: var(--color1);
+    border: none;
+    transition: background-color,color,box-shadow,transform 0.05s;
+    color: var(--color2);
+    font-family: var(--font1);
+    font-size:  clamp(0.5rem, 1.3vw, 2rem);
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    gap: 10px;
+    box-sizing: border-box;
+    padding-left: 5px;
+    border: 2px solid var(--color3);
+}
+.bar-button:hover{
+    background-color: var(--color3);
+    cursor: pointer;
+    color: var(--color1);
+    transform: translateX(-3%);
+}
+.bar-button>svg{
+    width: 35px;
+    height: 35px;
+}
+footer{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    box-sizing: border-box;
+    padding: 10px;
+    font-family: var(--font1);
+    font-size: clamp(0.3rem, 0.6vw, 1.3rem);
+}
+
+
+/* 
+
+    this be the code for menus 
+
+*/
+main {
+    max-width: 1620px;
+    width: 100%;
+    height: 100%;
+    position: relative;
+    font-family: var(--font1),sans-serif;
+}
+.menu{
+    width: 100%;
+    height: 100%;
+    display: none;
+}
+/* 
+
+    the play menu 
+
+*/
+
+#play-menu{
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    font-family: 'Press Start 2P', sans-serif;
+    /* background-color: var(--color1); */
+    /* opacity: 0.8; */
+}
+.play-header{
+    width: 100%;
+    height: 22%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: clamp(1rem, 2.4vw, 3rem);
+    color: var(--color3);
+    text-shadow: 0 0 14px var(--color5);
+    text-transform: uppercase;
+}
+.play-section{
+    width: 100%;
+    height: 45%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 20px;
+}
+.play-config-div{
+    height: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 22px;
+}
+.play-config{
+    flex: 1;
+    height: 80%;
+    background-color: var(--color4);
+    text-transform: uppercase;
+    border: 2px solid var(--color3);
+    font-family: var(--font1);
+    color: var(--color2);
+    font-size: clamp(0.8rem,1.2vw,1.8rem);
+}
+.play-config-selected{
+    background-color: var(--color3);
+    color: var(--color1);
+    box-shadow: 0 0 20px var(--color5);
+}
+#play-amount-config{
+    width: 77%;
+}
+#play-gamemode-config{
+    width: 67%;
+}
+#play-map-config{
+    width: 57%;
+}
+#start-div{
+    width: 100%;
+    height: 20%;
+    min-height: 130px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#start-button{
+    background-color: var(--color3);
+    color: var(--color1);
+    width: 180px;
+    height: 70px;
+    border: none;
+    font-size: clamp(0.8rem,1.2vw,1.8rem);
+    font-family: var(--font1);
+    position: relative;
+    z-index: 5;
+}
+#start-button::before{
+    content: "";
+    position: absolute;
+    inset: -8px;
+    /* width: 110%; */
+    /* height: 110%; */
+    /* background-color: #ff006e; */
+    border: 2px solid var(--color3);
+}
+
+/* .play-section{
+    width: 100%;
+    height: 75%;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+}
+.play-setup-button{
+    width: 330px;
+    height: 290px;
+    display: block;
+    border: 2px solid var(--color3);
+    background-color: var(--color4);
+    color: var(--color2);
+    font-family: 'Press Start 2P', sans-serif;
+    font-size: clamp(0.7rem, 1.3vw, 2rem);
+}
+.play-setup-button:hover{
+    background-color: var(--color3);
+    color: var(--color1);
+    box-shadow: 0 0 10px var(--color3);
+}
+.play-image{
+    width: 108px;
+    height: 108px;
+}
+
+.play-active{
+    display: flex;
+} */
+
+
+
+/* 
+
+    litwo ojczyzno moja ty jestes jak zdrowie! ile cie trzeba cenic ten tylko sie dowie kto cie stracil
+
+*/
+#LAN-menu{
+    background-color: var(--color4);
+    opacity: 0.8;
+}
+#cosmetics-menu{
+    background-color: var(--color4);
+    opacity: 0.8;
+}
+
+.active{
+    display: flex;
+}
+
+/* 
+
+    litwo ojczyzno moja ty jestes jak zdrowie! ile cie trzeba cenic ten tylko sie dowie kto cie stracil
+
+*/
+
+#settings-menu{
+    background-color: var(--color1);
+    /* max-width: 2560px; */
+    height: 100%;
+    /* display: flex; */
+    align-items: center;
+    justify-content: center;
+}
+.settings-categories{
+    width: 22%;
+    height: 70%;
+    max-height: 800px;
+    background-color: var(--color1);
+    border: 2px solid var(--color3);
+    box-sizing: border-box;
+}
+.settings-header{
+    display: block;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: clamp(1.3rem,2vw,2.4rem);
+    text-shadow: 0 0 12px var(--color5);
+}
+.settings-list{
+    list-style-type: none;
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-left: 30px;
+}
+.setting-category{
+    padding: 10px;
+    font-size: clamp(0.8rem,1.1vw,2rem);
+}
+.selected-category{
+    border-left: 10px solid var(--color3);
+}
+.settings::-webkit-scrollbar {
+    width: 6px;
+}
+.settings::-webkit-scrollbar-thumb {
+    background: var(--color3);
+}
+.settings{
+    height: 70%;
+    max-height: 800px;
+    width: 50%;
+    overflow-y: scroll;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    box-sizing: border-box;
+    padding-top: 3vh;
+    gap: 30px;
+    background-color: var(--color4);
+}
+.setting{
+    width: 90%;
+    min-height: 50px;
+    display: none;
+    gap: 14%;
+}
+.active-setting {
+    display: flex;
+}
+.setting-name{
+    width: 48%;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: clamp(0.7rem, 1vw, 2rem);
+}
+.setting-value{
+    width: 48%;
+    background-color: var(--color3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--color1);
+}
+
+
+
+
+/* login */
+.login-section{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.login-card{
+    width: 50%;
+    height: 60%;
+    border: 2px solid var(--color3);
+    box-shadow: 0 0px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 10px;
+    background-color: var(--color4);
+}
+
+.login-card > h3{
+    font-size: clamp(1.4rem, 3.2vw, 4.3rem);
+    margin: 0;
+    height: 35%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    word-spacing: -80%;
+    text-shadow: 0 0 16px var(--color3);
+}
+.login-form{
+    width: 90%;
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 20px;
+}
+#username,#password{
+    outline: none;
+    width: 90%;
+    height: 30px;
+    background-color: transparent;
+    border: none;
+    border-bottom: 4px solid var(--color3);
+    color: var(--color2);
+    font-size: clamp(0.7rem, 1vw, 2rem);
+    font-family: var(--font1);
+    padding: 10px;
+    transition: box-shadow 0.3s;
+}
+#username::placeholder,#password::placeholder{
+    color: var(--color3);
+    opacity: 0.3;
+}
+#username:focus,#password:focus{
+    box-shadow: 0 0 10px var(--color3)
+}
+#request{
+    width: 140px;
+    height: 50px;
+    border: none;
+    background-color: var(--color3);
+    font-family: var(--font1);
+    word-spacing: -60%;
+    font-size: clamp(0.7rem, 1vw, 2rem);
+    transition: all 0.2s;
+    margin-top: 30px;
+}
+#request:hover{
+    background-color: var(--color1);
+    border: 2px solid var(--color3);
+    color: var(--color3);
+}
+
+
+/* 
+
+    game style
+
+*/
+.game-section{
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--color4);
+}
+#gameCanvas{
+    background-color: var(--color1);
+    /* background-image: url(./assets/image.png); */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    box-shadow: 0 0 10px var(--color5);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* pandemonium */
+
+@media (min-width: 1200px) {
+    .bar-button{
+        padding-left: 35px;
+    }
+    header{
+        padding-left: 20px;
+    }
+    
+}
+@media (max-width: 1200px) {
+    .settings{
+        width: 68%;
+    }
+    .settings-categories{
+        width: 32%;
+    }
+    .settings-header{
+        font-size: clamp(0.9rem,2.3vw,2rem);
+    }
+}
